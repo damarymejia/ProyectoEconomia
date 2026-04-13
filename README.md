@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mundo Digital - Tienda de Tecnología
 
 ## Requisitos previos (instalar en orden)
@@ -95,3 +96,6 @@ Para entrar al panel de administrador:
 - Políticas de la tienda
 - Diseño 100% responsive
 - SEO básico con metaetiquetas
+=======
+# ProyectoEconomia
+>>>>>>> 395186e806f12ef3760a37fcaa7bf18adfe30016
